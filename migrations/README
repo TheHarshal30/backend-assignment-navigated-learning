@@ -1,0 +1,2 @@
+Single-database configuration for Flask-Migrate / Alembic.
+Run `flask db upgrade` to apply migrations.
